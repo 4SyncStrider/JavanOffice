@@ -1,26 +1,32 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#0b2b1c" />
-    <link rel="manifest" href="../../manifest.webmanifest" />
-    <link rel="icon" type="image/png" href="../../icons/javan.png" />
-    <link rel="stylesheet" href="public/style.css" />
-    <title>Google Dino | JavanOffice</title>
-  </head>
 
-  <body>
-    <header class="game-navigation">
-      <a href="../../index.html">← Main menu</a>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b2b1c" />
+  <link rel="manifest" href="../../manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="../../icons/javan.png" />
+  <link rel="stylesheet" href="../../fonts/font.css">
+  <link rel="stylesheet" href="public/style.css" />
+  <title>Google Dino | JavanOffice</title>
+</head>
+
+<body>
+  <header class="game-navigation">
+    <a href="../../index.html">← Main menu</a>
+    <div class="header-copy">
+      <p class="eyebrow">JAVANOFFICE GAMES</p>
       <span>Google Dino</span>
-    </header>
-    <div id="app">
-      <div id="game-container"></div>
     </div>
-    <script type="module" src="../phaser/phaser.min.js"></script>
-    <script type="module" src="src/scences/Game.js"></script>
-    <script type="module" src="src/main.js"></script>
-    <script type="module" src="../../pwa-register.js"></script>
-  </body>
+  </header>
+  <div id="app">
+    <div id="game-container"></div>
+  </div>
+  <script src="../phaser/phaser.min.js"></script>
+  <script src="src/scences/Game.js"></script>
+  <script src="src/main.js"></script>
+  <script type="module" src="../../pwa-register.js"></script>
+</body>
+
 </html>

@@ -5,11 +5,12 @@ body {
   padding: 0;
   color: rgba(255, 255, 255, 0.87);
   background: #0b2b1c;
+  font-weight: 700;
   font-family: "Source Code Pro", Consolas, monospace;
 }
 
 .game-navigation {
-  height: 52px;
+  height: 68px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -17,6 +18,17 @@ body {
   color: #f4f7f4;
   background: #193a2b;
   border-bottom: 1px solid #456653;
+}
+
+.header-copy {
+  text-align: right;
+}
+
+.eyebrow {
+  margin: 0 0 3px;
+  color: #c4d3c9;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
 }
 
 .game-navigation a {
@@ -30,8 +42,8 @@ body {
 
 #app {
   width: 100%;
-  height: calc(100vh - 52px);
-  height: calc(100dvh - 52px);
+  height: calc(100vh - 68px);
+  height: calc(100dvh - 68px);
   min-height: 320px;
   overflow: hidden;
   display: flex;
