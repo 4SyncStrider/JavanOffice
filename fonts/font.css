@@ -1,0 +1,7 @@
+@font-face {
+    font-family: 'Source Code Pro';
+    font-weight: 700;
+    font-style: normal;
+    font-stretch: normal;
+    src: url('../fonts/SourceCodePro-Bold.otf.woff2') format('woff2');
+}
