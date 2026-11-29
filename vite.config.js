@@ -15,6 +15,7 @@ const pages = [
   "GAmes/Chess/index.html",
   "GAmes/HumanBenchmark/index.html",
   "GAmes/Sudoku/Sudoku.html",
+  "GAmes/Nahida_Farm/index.html",
 ];
 
 const staticFiles = [
@@ -36,6 +37,8 @@ const staticDirectories = [
   "GAmes/Google_dino/public/assests",
   "GAmes/Google_dino/src",
   "GAmes/Chess/images",
+  "GAmes/Nahida_Farm/assets",
+  "GAmes/Nahida_Farm/src"
 ];
 
 function getFiles(path) {

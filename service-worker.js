@@ -65,6 +65,22 @@ const APP_SHELL = [
   "./GAmes/Sudoku/Sudoku.html",
   "./GAmes/HumanBenchmark/index.html",
   "./GAmes/HumanBenchmark/game.js",
+  "./GAmes/Nahida_Farm/index.html",
+  "./GAmes/Nahida_Farm/src/config.js",
+  "./GAmes/Nahida_Farm/src/main.js",
+  "./GAmes/Nahida_Farm/assets/farmer.png",
+  "./GAmes/Nahida_Farm/assets/ground.png",
+  "./GAmes/Nahida_Farm/assets/plot.png",
+  "./GAmes/Nahida_Farm/assets/player-right.png",
+  "./GAmes/Nahida_Farm/assets/player-left.png", 
+  "./GAmes/Nahida_Farm/assets/Full-grown.png", 
+  "./GAmes/Nahida_Farm/assets/Stage-2.png",
+  "./GAmes/Nahida_Farm/assets/Stage-1.png",
+  "./GAmes/Nahida_Farm/assets/crate.png",
+  "./GAmes/Nahida_Farm/assets/dotor-crate.png",
+  "./GAmes/Nahida_Farm/assets/shop.png",
+  "./GAmes/Nahida_Farm/assets/grass1.png",
+  "./GAmes/Nahida_Farm/assets/grass2.png",
 ];
 
 self.addEventListener("install", (event) => {
