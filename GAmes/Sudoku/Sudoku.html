@@ -4,18 +4,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b2b1c"/>
+  <link rel="stylesheet" href="../../fonts/font.css">
   <link rel="manifest" href="../../manifest.webmanifest">
   <link rel="shortcut icon" href="../../icons/javan.png" type="image/png">
   <title>Sudoku | JavanOffice</title>
   <style>
-    @font-face {
-      font-family: "Source Code Pro";
-      font-weight: 700;
-      font-style: normal;
-      font-stretch: normal;
-      src: url(../../fonts/SourceCodePro-Bold.otf.woff2) format(woff2);
-    }
-
     :root {
       color-scheme: light;
       --ink: #000;
@@ -36,8 +30,8 @@
       padding: 24px 14px;
       background: var(--page-bg);
       color: var(--ink2);
-      font-family: 'Source Code Pro', Arial, Helvetica, sans-serif;
       font-weight: 700;
+      font-family: 'Source Code Pro', Arial, Helvetica, sans-serif;
       display: flex;
       justify-content: center;
       align-items: flex-start;
@@ -52,6 +46,14 @@
       font-size: 2rem;
       margin: 0 0 8px;
       letter-spacing: .04em;
+    }
+
+    .eyebrow {
+      margin: 0 0 6px;
+      color: #7be3ff;
+      text-align: center;
+      font-size: 0.72rem;
+      letter-spacing: 0.16em;
     }
 
     .subtitle {
@@ -219,6 +221,7 @@
 
 <body>
   <main>
+    <p class="eyebrow">JAVANOFFICE GAMES</p>
     <h1>Sudoku</h1>
     <button type="button" id="Back">Back</button>
     <p class="subtitle">A classic number puzzle.</p>

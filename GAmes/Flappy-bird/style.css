@@ -1,3 +1,5 @@
+
+
 :root {
   color-scheme: dark;
   --page: #2f8b5c;
@@ -20,6 +22,7 @@ body {
   padding: 28px 16px 40px;
   color: var(--text);
   background: radial-gradient(ellipse at 50% 0%, #4da878 0, var(--page) 56%, #216341 100%);
+  font-weight: 700;
   font-family: "Source Code Pro", Consolas, monospace;
 }
 

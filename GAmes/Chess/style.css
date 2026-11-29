@@ -33,6 +33,7 @@ body {
   margin: 0;
   color: var(--ink);
   font-family: "Source Code Pro", monospace;
+  font-weight: 700;
 }
 body.xiangqi-active {
   min-width: 0;
