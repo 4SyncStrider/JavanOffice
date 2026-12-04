@@ -9,6 +9,10 @@ const config = {
     height: HEIGHT,
     backgroundColor: '#222222',
     parent: 'game-box',
+    scale: {
+        mode: Phaser.Scale.FIT,
+        autoCenter: Phaser.Scale.CENTER_BOTH,
+    },
     scene: {
         create: create
     }

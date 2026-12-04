@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b2b1c" />
+    <link rel="stylesheet" href="../../fonts/font.css">
+    <title>Nahida Farm - JavanOffice</title>
+</head>
+
+<body>
+    <style>
+        body {
+            margin: 0;
+            background-color: #2f8b5c;
+            color: white;
+            font-weight: 700;
+            font-family: "Source Code Pro", Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .game-navigation {
+            height: 68px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 18px;
+            color: #f4f7f4;
+            background: #193a2b;
+            border-bottom: 1px solid #456653;
+        }
+
+        .game-navigation a {
+            color: inherit;
+        }
+
+        .header-copy {
+            text-align: right;
+        }
+
+        .eyebrow {
+            margin: 0 0 3px;
+            color: #c4d3c9;
+            font-size: 0.72rem;
+            letter-spacing: 0.12em;
+        }
+
+        .header-copy h1 {
+            margin: 0;
+            font-size: 1.15rem;
+        }
+
+        #game {
+            width: 100%;
+            height: calc(100vh - 68px);
+            min-height: 320px;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        #instructions {
+            background-color: #193a2b;
+        }
+    </style>
+
+    <header class="game-navigation">
+        <a href="../../index.html">← Main menu</a>
+        <div class="header-copy">
+            <p class="eyebrow">JAVANOFFICE GAMES</p>
+            <h1>Nahida Farm</h1>
+        </div>
+    </header>
+    <br>
+    <main>
+        <section id="instructions">
+            <details>
+                <summary>Instructions</summary>
+                <h3>Use D or &larr; to move left, A or &rarr; to move right, and Space to jump</h3>
+                <h3>Press E to place and pick up crops within plot's range</h3>
+                <h3>Press E to interact with shop owner within shop's range</h3>
+            </details>
+        </section>
+        <div id="game">
+            <section id="gContainer"></section>
+        </div>
+    </main>
+
+    <script src="../phaser/phaser.min.js"></script>
+    <script src="../../pwa-register.js"></script>
+    <script src="src/main.js"></script>
+    <script src="src/config.js"></script>
+</body>
+
+</html>
