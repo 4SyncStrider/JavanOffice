@@ -81,11 +81,7 @@
       cursor: pointer;
     }
 
-    button:hover,
-    select:hover {
-      background: #135033;
-    }
-
+    
     button:focus-visible,
     select:focus-visible,
     .cell:focus-visible {
@@ -214,6 +210,13 @@
       button,
       select {
         padding: 8px 9px;
+      }
+    }
+
+    @media (hover: hover) {
+      button:hover,
+      select:hover {
+        background: #135033;
       }
     }
   </style>

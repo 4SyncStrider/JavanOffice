@@ -121,7 +121,6 @@ input {
   background: rgba(123, 227, 255, 0.1);
 }
 
-.list-tab:hover,
 .list-tab:focus-visible {
   transform: translateY(-1px);
   outline: none;
@@ -175,11 +174,6 @@ input {
   padding: 10px 14px;
 }
 
-.task-form button:hover,
-.small-button:hover,
-.task-actions button:hover {
-  transform: translateY(-1px);
-}
 
 .secondary {
   background: rgba(255, 255, 255, 0.08);
@@ -316,5 +310,18 @@ input {
 
   .task-form {
     flex-direction: column;
+  }
+}
+
+@media(hover: hover) {
+  .task-form button:hover,
+  .small-button:hover,
+  .task-actions button:hover {
+    transform: translateY(-1px);
+  }
+
+  .list-tab:hover {
+    transform: translateY(-1px);
+    outline: none;
   }
 }

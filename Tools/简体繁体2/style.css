@@ -91,14 +91,6 @@ textarea {
   color: #07231a;
 }
 
-.convert-btn:hover {
-  background: #397c8e;
-}
-
-.secondary-btn:hover {
-  background: hsla(0, 0%, 100%, 0.399);
-}
-
 .secondary-btn {
   background: rgba(255, 255, 255, 0.04);
   color: var(--text);
@@ -149,5 +141,15 @@ textarea::placeholder {
   .tool-header {
     flex-direction: column;
     align-items: flex-start;
+  }
+}
+
+@media(hover: hover) {
+  .convert-btn:hover {
+    background: #397c8e;
+  }
+
+  .secondary-btn:hover {
+    background: hsla(0, 0%, 100%, 0.399);
   }
 }

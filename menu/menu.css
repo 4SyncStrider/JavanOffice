@@ -131,7 +131,6 @@ h2 {
     background 0.18s ease;
 }
 
-.nav-link:hover,
 .nav-link:focus-visible {
   transform: translateY(-4px);
   background: rgba(255, 255, 255, 0.06);
@@ -155,7 +154,6 @@ h2 {
     background 0.2s ease;
 }
 
-.nav-link:hover .icon,
 .nav-link:focus-visible .icon {
   transform: scale(1.12);
   background: rgba(122, 243, 255, 0.12);
@@ -174,7 +172,7 @@ h2 {
   border: none;
 }
 
-.info-container a { 
+.info-container a {
   color: inherit;
 }
 
@@ -210,5 +208,19 @@ h2 {
 
   pre {
     margin-top: auto;
+  }
+}
+
+@media (hover: hover) {
+  .nav-link:hover {
+    transform: translateY(-4px);
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.14);
+    outline: none;
+  }
+
+  .nav-link:hover .icon {
+    transform: scale(1.12);
+    background: rgba(122, 243, 255, 0.12);
   }
 }
