@@ -16,7 +16,7 @@ const gameConfig = {
         default: 'arcade',
         arcade: {
             gravity: { y: 500 },
-            debug: 1
+            debug: 0
         }
     }
 }

@@ -68,6 +68,7 @@ const APP_SHELL = [
   "./GAmes/Nahida_Farm/index.html",
   "./GAmes/Nahida_Farm/src/config.js",
   "./GAmes/Nahida_Farm/src/main.js",
+  "./GAmes/Nahida_Farm/src/shop.js",
   "./GAmes/Nahida_Farm/assets/farmer.png",
   "./GAmes/Nahida_Farm/assets/ground.png",
   "./GAmes/Nahida_Farm/assets/plot.png",
