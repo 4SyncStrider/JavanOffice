@@ -154,7 +154,7 @@ class Farm extends Phaser.Scene {
         this.jumpKey = this.input.keyboard.addKey(Phaser.Input.Keyboard.KeyCodes.SPACE);
         this.plantCrops = this.interactWithShop;
         this.harvestCrops = this.interactWithShop;
-        this.shopInteraction = new ShopInteraction(this, this.player, this.shop, this.mainTextBox);
+        this.shopInteraction = new window.ShopInteraction(this, this.player, this.shop, this.mainTextBox);
     }
 
     update() {

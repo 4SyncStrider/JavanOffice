@@ -21,11 +21,7 @@ const pages = [
 const staticFiles = [
   "manifest.webmanifest",
   "service-worker.js",
-  "GAmes/Flappy-bird/script.js",
-  "GAmes/Chess/xiangqi.js",
-  "GAmes/Chess/script.js",
-  "GAmes/HumanBenchmark/Game.js",
-  "Tools/to-do/script.js",
+  "pwa-register.js"
 ];
 
 const staticDirectories = [

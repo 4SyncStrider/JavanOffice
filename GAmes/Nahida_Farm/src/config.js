@@ -11,7 +11,7 @@ const gameConfig = {
         mode: Phaser.Scale.FIT,
         autoCenter: Phaser.Scale.CENTER_BOTH,
     },
-    scene: [Farm],
+    scene: [window.Farm],
     physics: {
         default: 'arcade',
         arcade: {

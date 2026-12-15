@@ -788,3 +788,5 @@ class Game extends Phaser.Scene {
     }
   }
 }
+
+window.Game = Game;

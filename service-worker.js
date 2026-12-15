@@ -1,4 +1,4 @@
-const CACHE_NAME = "javanoffice-pwa-v9";
+const CACHE_NAME = "javanoffice-pwa-v11";
 const APP_SHELL = [
   "./",
   "./index.html",
@@ -64,7 +64,7 @@ const APP_SHELL = [
   "./GAmes/Google_dino/public/assests/restart-white.png",
   "./GAmes/Sudoku/Sudoku.html",
   "./GAmes/HumanBenchmark/index.html",
-  "./GAmes/HumanBenchmark/game.js",
+  "./GAmes/HumanBenchmark/Game.js",
   "./GAmes/Nahida_Farm/index.html",
   "./GAmes/Nahida_Farm/src/config.js",
   "./GAmes/Nahida_Farm/src/main.js",
@@ -145,7 +145,7 @@ self.addEventListener("fetch", (event) => {
           return response;
         })
         .catch(async () => {
-          const cachedPage = await caches.match(request);
+          const cachedPage = await caches.match(request, { ignoreVary: true });
           if (cachedPage) return cachedPage;
           return (await caches.match("./index.html")) || Response.error();
         })
@@ -154,7 +154,7 @@ self.addEventListener("fetch", (event) => {
   }
 
   event.respondWith(
-    caches.match(request).then((cachedResponse) => {
+    caches.match(request, { ignoreVary: true }).then((cachedResponse) => {
       const networkResponse = fetch(request)
         .then((response) => {
           if (response.ok) {
