@@ -4,6 +4,9 @@ const gameConfig = {
     height: 600,
     backgroundColor: "#65b9e6",
     parent: "gContainer",
+    dom: {
+        createContainer: 1
+    },
     scale: {
         mode: Phaser.Scale.FIT,
         autoCenter: Phaser.Scale.CENTER_BOTH,
@@ -12,8 +15,8 @@ const gameConfig = {
     physics: {
         default: 'arcade',
         arcade: {
-            gravity: { y: 300 },
-            debug: false
+            gravity: { y: 500 },
+            debug: 1
         }
     }
 }
