@@ -43,8 +43,6 @@
   </div>
 
   <script type="module">
-    import OpenCC from "./full.js"
-
     const inputText = document.querySelector("#inputText");
     const outputText = document.querySelector("#outputText");
     const statusMessage = document.querySelector("#statusMessage");
@@ -54,11 +52,11 @@
 
     console.log(copyButton);
 
-    function makeConverter(from, to) {
+    function makeConverter(OpenCC, from, to) {
       return OpenCC.Converter({ from: from, to: to });
     }
 
-    function convertText(direction) {
+    async function convertText(direction) {
       const text = inputText.value;
 
       if (!text.trim()) {
@@ -67,8 +65,16 @@
         return;
       }
 
+      convertButtons.forEach((button) => {
+        button.disabled = true;
+      });
+      statusMessage.textContent = "Loading converter...";
+
       try {
-        const converter = direction === "s2t" ? makeConverter("cn", "tw") : makeConverter("tw", "cn");
+        const { default: OpenCC } = await import("./full.js");
+        const converter = direction === "s2t"
+          ? makeConverter(OpenCC, "cn", "tw")
+          : makeConverter(OpenCC, "tw", "cn");
 
         outputText.value = converter(text);
         statusMessage.textContent =
@@ -79,6 +85,10 @@
         outputText.value = "";
         statusMessage.textContent = "Conversion failed. Please try a different text sample.";
         console.error(error);
+      } finally {
+        convertButtons.forEach((button) => {
+          button.disabled = false;
+        });
       }
     }
 
